@@ -2,7 +2,7 @@
 
 1. Клонируете репозиторий в любую директорию:
 
-`$ git clone https://github.com/ProstoServak/(название репозитория)`
+`$ https://github.com/FixvolvV/dockers-composes.git`
 
 2. Выберите что вам нужно запустить, переходите в директорию с нужным сервисом:
 
