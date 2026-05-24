@@ -2,7 +2,7 @@
 
 1. Клонируете репозиторий в любую директорию:
 
-`$ https://github.com/FixvolvV/dockers-composes.git`
+`$ https://github.com/FixvolvV/Compose.git`
 
 2. Выберите что вам нужно запустить, переходите в директорию с нужным сервисом:
 
@@ -18,4 +18,4 @@ _Можно писать команду с параметром запуска `
 
 4. Для остановки всех сервисов:
 
-`$ docker/podman compose down`*
+`$ docker/podman compose down`
